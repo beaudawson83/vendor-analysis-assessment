@@ -1,0 +1,387 @@
+Vendor Name,Department,Last 12 months Cost (USD),Description,Suggestion,Confidence,Recurring
+Salesforce Uk Ltd-Uk,SaaS,3117225.8877216,Salesforce CRM platform (UK contracting entity); primary system of record for sales and customer data.,Optimize,HIGH,Y
+Navan (Tripactions Inc),G&A,357983.6164072,Navan (formerly TripActions) corporate travel & expense management platform; UK/EU billing entity.,Consolidate,HIGH,Y
+Bdo Llp,Professional Services,343081.3853496,"BDO LLP UK statutory audit, tax and advisory; one of several Big-4/mid-tier audit firms (BDO/RSM/GT/PwC/Crowe).",Consolidate,HIGH,Y
+Tog Uk Properties Limited,Facilities,263821.1593744,The Office Group (TOG) — London serviced office / flex workspace; one of several coworking providers.,Consolidate,HIGH,Y
+Cloudcrossing Bvba,Engineering,208675.1466944,Belgian cloud/IT services reseller (BVBA); likely AWS/Azure managed-services or licensing partner. — unconfirmed (modified name); verify scope with seller.,Optimize,LOW,Y
+Zagrebtower D.O.O.,Facilities,183754.4183896,"Zagrebtower — Class-A office tower in Zagreb, Croatia; primary Croatia office lease.",Consolidate,HIGH,Y
+Innovent Spaces Private Limited,Facilities,147347.8039136,Innovent Spaces — Indian coworking / serviced offices provider; one of several APAC workspace providers.,Consolidate,HIGH,Y
+Weking D.O.O.,Facilities,144093.201148,Croatian workspace / office services provider (D.O.O.); likely secondary Zagreb office or coworking site. — verify with seller,Consolidate,LOW,Y
+Jensten Insurance Brokers,G&A,142699.7305688,Jensten — UK commercial insurance broker placing company P&C / liability cover.,Consolidate,HIGH,Y
+Gpt Space & Co,Facilities,133506.776816,GPT Space — serviced office / flex workspace provider; sits in the broader coworking cluster.,Consolidate,MED,Y
+Aetna Life And Casualty Ltd,G&A,124661.4588432,Aetna international employee medical insurance carrier; part of the multi-carrier insurance cluster.,Consolidate,HIGH,Y
+Rsm Uk Corporate Finance Llp,M&A,117077.8757856,RSM UK Corporate Finance — sell-side / buy-side M&A advisory; engaged for the transaction.,Terminate,HIGH,N
+Amazon Web Services Llc,Engineering,106399.2364888,AWS — primary public-cloud infrastructure (US LLC contracting entity).,Optimize,HIGH,Y
+Telefonica Global Services Gmbh,G&A,89879.5842232,Telefónica Global Services — enterprise telecom / WAN / mobile carrier; part of the multi-telecom cluster.,Consolidate,HIGH,Y
+Hr Solution International Gmbh,G&A,80822.7573232,HR Solution International (DE) — international payroll / EOR services; duplicated with the Swiss AG entity.,Consolidate,HIGH,Y
+4I Advisory Services,Professional Services,71860.3409824,4i Advisory Services — India-based tax/finance/compliance advisory; sits with the audit/advisory cluster. Sister entity '4i Management Consulting Pvt Ltd' (row 71) implies an ongoing advisory relationship. — verify if engagement is transaction-related,Consolidate,MED,Y
+Bisley Law Ltd,Legal,67414.2623224,Bisley Law — UK boutique commercial law firm; one of many external counsel relationships.,Consolidate,HIGH,Y
+Infosys,Professional Services,66570.422208,Infosys — Indian IT services / managed-services / implementation partner.,Optimize,HIGH,Y
+Big Frontier Pty Ltd (Cult Of Monday),Marketing,66131.303328,Cult of Monday (Big Frontier) — Australian brand / creative / marketing agency.,Optimize,MED,Y
+Harmonic Group Limited,Professional Services,65417.735148,Harmonic Group — UK consultancy (organisational/management advisory); generic external advisor. — verify with seller,Consolidate,LOW,Y
+Wework Singapore Pte. Ltd.,Facilities,64373.3640784,WeWork Singapore — coworking / serviced offices; APAC presence in the multi-coworking cluster.,Consolidate,HIGH,Y
+Cloud Technology Solutions Ltd,Engineering,60661.3458128,Cloud Technology Solutions (CTS) — UK Google Cloud / Workspace reseller and migration partner.,Optimize,HIGH,Y
+"Navan, Inc",G&A,57929.2945144,Navan (US Inc.) — corporate T&E platform; duplicate billing entity with Navan UK row.,Consolidate,HIGH,Y
+Tmforum,Marketing,57560.4346552,TM Forum — telecom industry standards / membership body; industry presence and frameworks.,Consolidate,HIGH,Y
+Linkedin Ireland Limited,Sales,55572.6898584,LinkedIn (IE) — Sales Navigator / Recruiter licensing; part of the sales-intelligence cluster.,Optimize,HIGH,Y
+Kimble Applications Ltd,SaaS,52825.2693992,Kimble (now Kantata) — Professional Services Automation (PSA) for service-delivery firms.,Optimize,HIGH,Y
+Sage Uk Limited,Finance,46894.9689248,Sage UK — accounting / ERP software; finance back-office system.,Optimize,HIGH,Y
+Grant Thornton,Professional Services,46538.5507672,Grant Thornton — audit / tax / advisory; overlaps BDO/RSM/PwC in the audit cluster.,Consolidate,HIGH,Y
+"Sveuä_x008d_Iliå¡Te U Zagrebu, Studentski Centar",G&A,44299.0444792,University of Zagreb Student Centre — Croatian student-contract labour intermediary (cheap student staffing).,Consolidate,MED,Y
+Ss&C Intralinks Inc,M&A,39966.4048632,SS&C Intralinks — virtual data room used for the M&A diligence process.,Terminate,HIGH,N
+Veniture D.O.O.,Professional Services,39342.1241888,Croatian business / startup advisory firm (Veniture D.O.O.); small ad-hoc consultancy.,Optimize,LOW,Y
+Accutrainee Limited,Legal,38840.7968008,Accutrainee — UK trainee-solicitor secondment programme; legal-team trainee labour.,Consolidate,HIGH,Y
+Mason Frank International Ltd,G&A,38147.7208352,Mason Frank — Salesforce-specialist recruitment agency; part of the multi-recruiter cluster.,Consolidate,HIGH,Y
+"Houlihan Lokey Advisors, Llc",M&A,37461.2316528,Houlihan Lokey — investment-bank M&A advisor; deal-related engagement.,Terminate,HIGH,N
+Vector Capital Management Lp,M&A,32426.7336936,Vector Capital — tech-focused private-equity firm; transaction-related advisory / management fees.,Terminate,MED,Y
+Hubspot Ireland Limited,SaaS,32187.413904,HubSpot — CRM / marketing-automation; overlaps materially with Salesforce.,Consolidate,HIGH,Y
+Nefron - Obrt Za Poslovne Usluge,Professional Services,30613.904584,Croatian sole-trader (obrt) providing general business / accounting / admin services.,Optimize,LOW,Y
+"Planful, Inc.",Finance,27741.335243999998,Planful — FP&A / corporate-planning SaaS for budgeting and forecasting.,Optimize,HIGH,Y
+Cognism Limited,Sales,27013.129768,Cognism — B2B contact / sales-intelligence data; overlaps with Lusha and 6sense.,Consolidate,HIGH,Y
+Uberflip,Marketing,26090.98012,Uberflip — content-experience platform for marketing.,Optimize,HIGH,Y
+Agram Life Osiguranje D.O.O.,G&A,24952.1984912,Agram Life — Croatian life-insurance carrier; part of the employee-benefits insurance cluster.,Consolidate,HIGH,Y
+Google Ireland Limited,SaaS,24797.7750184,Google (IE) — Google Workspace and/or Google Ads billing entity.,Optimize,HIGH,Y
+Zuric I Partneri Odvjetnicko Drustvo D.O.O.,Legal,24135.4373744,Žurić i Partneri — Croatian corporate law firm; local outside counsel.,Consolidate,HIGH,Y
+Care Health Insurance Company Limited,G&A,24044.6861392,Care Health — Indian retail/group medical insurer; part of the multi-region health-insurance cluster.,Consolidate,HIGH,Y
+New Star Networks(Nsn),G&A,23886.603342399998,New Star Networks — UK business telecom / VoIP / connectivity provider.,Consolidate,MED,Y
+Bupa- Supplier,G&A,22799.784114399998,Bupa — UK private medical insurance carrier; overlaps Bupa Australia / Aetna / Cigna.,Consolidate,HIGH,Y
+Shree Info System Solutions Pvt Ltd,Engineering,22275.0370528,Shree Info System Solutions — Indian IT-services / MSP / hardware supplier.,Optimize,MED,Y
+Technet It Recruitment,G&A,21952.284676,TechNet IT — UK technology recruitment agency; part of the multi-recruiter cluster.,Consolidate,HIGH,Y
+Mightyhive Ltd,Marketing,19041.6583664,MightyHive (now Media.Monks) — programmatic-media / paid-digital agency.,Optimize,HIGH,Y
+Cedar Recruitment Ltd,G&A,18537.4035192,Cedar Recruitment — UK finance/HR recruitment agency; part of the multi-recruiter cluster.,Consolidate,HIGH,Y
+Eurofast International Ltd-Greec,Professional Services,18164.1524712,Eurofast — Greek-HQ regional accounting/tax/advisory across SE-Europe; sits with the audit cluster.,Consolidate,HIGH,Y
+Hrvatski Telekom D.D.,G&A,18084.379208,"Hrvatski Telekom (HT, DT-owned) — Croatian fixed/mobile telecom; part of multi-telecom cluster.",Consolidate,HIGH,Y
+Sodexo Svc India Private Limited,G&A,17809.929908,Sodexo India — meal-voucher / employee-benefit cards programme.,Optimize,HIGH,Y
+Peakon Aps,G&A,17108.0715648,Peakon (now Workday Peakon Employee Voice) — engagement-survey platform.,Optimize,HIGH,Y
+Plus Your Business Ltd,Marketing,17073.6739192,UK social / digital-marketing consultancy (Google-ecosystem focus).,Optimize,LOW,Y
+Benefit Systems D.O.O.,G&A,16900.2219616,Benefit Systems Croatia — MultiSport-style gym/wellness employee benefit programme.,Optimize,HIGH,Y
+Smart Group Services D.O.O.,Professional Services,16438.4152728,Croatian generic business-services D.O.O.; ad-hoc service provider.,Optimize,LOW,Y
+Jones Lang Lasalle (Nsw) Pty Ltd,Facilities,16274.4775576,JLL (NSW) — Australian commercial real-estate / leasing agent.,Consolidate,HIGH,Y
+"Workato, Inc.",SaaS,16101.025599999999,Workato — iPaaS / SaaS integration & automation platform.,Optimize,HIGH,Y
+Konzum Plus D.O.O.,Facilities,15683.862664,Konzum — Croatian supermarket chain; office groceries / kitchen supplies.,Optimize,HIGH,Y
+Westbrook Advisers,Professional Services,15360.3784224,Westbrook Advisers — UK boutique advisory (tax/finance); sits with the audit cluster.,Consolidate,LOW,Y
+Work Easy Space Solutions Private Limited,Facilities,14913.209029599999,Work Easy Space — Indian coworking / serviced office; part of the workspace cluster.,Consolidate,HIGH,Y
+"Taxstudio, Ltd.",Professional Services,14642.419053599999,Taxstudio — boutique UK tax advisory; overlaps with main audit firms.,Consolidate,HIGH,Y
+Pingo D.O.O.,Professional Services,14508.487795199999,Croatian small-business services D.O.O. (Pingo); unspecified ad-hoc supplier.,Optimize,LOW,Y
+Magazin Raunalni Sistemi D.O.O.,Engineering,13870.301689599999,'Magazin Računalni Sistemi' — Croatian IT-hardware / computer-equipment retailer.,Optimize,HIGH,Y
+Tp Prime D.O.O.,Professional Services,13785.4053728,Croatian D.O.O. (TP Prime) — small specialist services supplier; nature uncertain.,Optimize,LOW,Y
+Granttree Limited,Professional Services,13658.7927624,GrantTree — UK R&D-tax-credit / innovation-funding consultancy.,Optimize,HIGH,Y
+Cigna Sg,G&A,13248.9484744,Cigna Singapore — APAC employee medical insurance carrier; part of insurance cluster.,Consolidate,HIGH,Y
+Collards Chartered Accountants,Professional Services,12878.6248856,Collards — UK chartered accountants; small-firm audit / accounts work.,Consolidate,HIGH,Y
+Bupa Australia,G&A,12462.9256792,Bupa Australia — local Australian private health-insurance carrier; in insurance cluster.,Consolidate,HIGH,Y
+4I Management Consulting Private Limited,Professional Services,12117.4854936,4i Management Consulting India — sister of 4i Advisory; consolidate within 4i and audit cluster.,Consolidate,HIGH,Y
+"Grad Zagreb, Gradski Ured Za Prostorno Ureä‘Enje,..",Facilities,11636.650319999999,City of Zagreb Office for Spatial Planning — municipal planning/permits fees for the Zagreb office.,Optimize,HIGH,Y
+Bijeli Pijesak Obrt Za Poslovno Savjetovanje,Professional Services,11605.180133599999,'Bijeli Pijesak' — Croatian sole-trader business-advisory; small consultancy.,Optimize,MED,Y
+Ramiro D.O.O.,Professional Services,11515.892628,Croatian D.O.O. (Ramiro) — small services supplier; specific function unclear.,Optimize,LOW,Y
+Visalogic Limited,G&A,11240.7114632,Visalogic — UK corporate immigration / visa-sponsorship services for mobile employees.,Optimize,MED,Y
+Poles Ltd - Hanbury Manor,G&A,10488.354448799999,"Hanbury Manor (Marriott resort, Hertfordshire) — corporate offsite / event venue.",Terminate,HIGH,Y
+Shoff Darby Companies,G&A,10100.4661048,Shoff Darby — Connecticut insurance brokerage; US employee-benefits / commercial cover.,Consolidate,HIGH,Y
+Emerge Development Consultancy Ltd,G&A,10046.3081096,Emerge Development — UK leadership/coaching/L&D consultancy.,Optimize,MED,Y
+Performancepro,G&A,10017.765382399999,PerformancePro — performance-review / HR-management software.,Optimize,MED,Y
+Microsoft Ireland Operations Limited,SaaS,9821.625616,Microsoft (IE) — M365 / Azure / Windows licensing.,Optimize,HIGH,Y
+Catering Muring,Facilities,9602.7980408,Croatian office catering supplier (Muring); routine in-office food service.,Consolidate,HIGH,Y
+Omonia D.O.O.,Professional Services,9558.8861528,Croatian D.O.O. (Omonia) — small services supplier; specific function unclear.,Optimize,LOW,Y
+Outreach Corporation,Sales,9206.127319199999,Outreach.io — sales-engagement / sequencing platform.,Consolidate,HIGH,Y
+Cbre Limited,Facilities,8395.221120799999,CBRE — commercial real-estate / property-management broker.,Consolidate,HIGH,Y
+Studentski Centar - Split,G&A,8269.3403752,Student Centre Split — Croatian student-contract labour intermediary; duplicates Zagreb/Karlovac centres.,Consolidate,MED,Y
+The Guardian,Marketing,8070.2731496,The Guardian — UK news media; ad placements or recruitment-ad spend.,Terminate,MED,Y
+Intertrust Singapore Corporate Services Pte Ltd - Csc,G&A,7359.6324288,Intertrust / CSC Singapore — corporate-secretarial / entity-admin services for APAC subsidiary.,Consolidate,HIGH,Y
+Goto Technologies Uk Limited,SaaS,7316.4524056,GoTo (LogMeIn) — GoToMeeting/GoToConnect remote-work and IT-support tooling.,Consolidate,HIGH,Y
+Hrsolution International Ag,G&A,6987.1132456,HR Solution International AG (Swiss entity) — duplicate of the German HR-Solution GmbH; consolidate to one.,Consolidate,HIGH,Y
+Trello,SaaS,6673.8751112,Trello — Atlassian-owned kanban tool; overlaps Jira/Confluence — fold into Atlassian estate.,Consolidate,HIGH,Y
+Obrt Sjaj Sunca,Facilities,6596.297442399999,Croatian sole-trader (obrt 'Sjaj Sunca') — likely office cleaning / maintenance service.,Optimize,LOW,Y
+Telefã³Nica Compras Electrã³Nicas S.L.,G&A,6157.1785623999995,Telefónica e-procurement (Spain) entity — Telefónica telecom services billing; consolidate with global Telefónica.,Consolidate,HIGH,Y
+Allianz Australia Workers' Compensation (Victoria) Limited,G&A,6098.6293784,Allianz Australia workers-compensation (Victoria) — statutory workers-comp cover.,Consolidate,HIGH,Y
+Icici Lombard Gic Ltd,G&A,5972.0167679999995,ICICI Lombard — Indian general-insurance carrier (health/property/liability).,Consolidate,HIGH,Y
+Mosaic Concept D.O.O.,Marketing,5730.501384,Croatian creative / design / marketing studio (Mosaic Concept D.O.O.).,Optimize,LOW,Y
+Limes Plus D.O.O.,Professional Services,5623.6491232,Limes Plus — Croatian audit / accounting / tax-advisory firm.,Consolidate,MED,Y
+Mercer Limited,G&A,5443.6103824,Mercer — global HR / benefits / retirement consulting and insurance broking.,Consolidate,HIGH,Y
+Acclime Corporate Services,G&A,5412.872060799999,Acclime — APAC corporate-services / entity-admin / company-secretary firm.,Consolidate,HIGH,Y
+Green Commute Initiative,G&A,5401.8940888,Green Commute Initiative — UK cycle-to-work salary-sacrifice benefit administrator.,Optimize,HIGH,Y
+Tattu Manchester Limited,G&A,5366.0327136,Tattu (Manchester) — restaurant; team dinner / corporate event spend.,Terminate,HIGH,Y
+Athlete Service Ltd,G&A,5284.7957208,Athlete Service — wellness / fitness / employee-benefits provider (UK).,Optimize,LOW,Y
+Amazon Web Services Inc.,Engineering,5153.0600568,AWS (US Inc. entity) — duplicate AWS contracting entity vs. AWS LLC; consolidate billing.,Consolidate,HIGH,Y
+Telemach Hrvatska D.O.O.,G&A,5134.031572,Telemach Croatia — cable/internet/telecom carrier; in multi-telecom cluster.,Consolidate,HIGH,Y
+"Acclime Usa, Inc",G&A,4994.97726,Acclime USA — US arm of Acclime corporate-services; consolidate with Acclime APAC.,Consolidate,HIGH,Y
+Centar Za Sigurnost D.O.O.,Facilities,4991.3179359999995,'Security Centre' — Croatian physical-security / guarding / access-control provider.,Optimize,HIGH,Y
+Profi Bar D.O.O.,Facilities,4916.6677264,Croatian café/bar supplier 'Profi Bar' — office coffee / refreshments.,Optimize,MED,Y
+Pricewaterhousecoopers Llp,Professional Services,4878.6107568,PwC — Big-4 audit/tax/advisory; one of several audit/advisory relationships.,Consolidate,HIGH,Y
+Pinnacle Partnership Ca,Professional Services,4836.1625984,Pinnacle Partnership Chartered Accountants — UK small-firm accountancy.,Consolidate,HIGH,Y
+The Virtual Legal Counsel Ltd,Legal,4800.3012232,The Virtual Legal Counsel — UK fractional-GC / outsourced in-house counsel.,Consolidate,HIGH,Y
+Australian Payroll Professionals Pty Ltd,G&A,4399.2393128,Australian Payroll Professionals — outsourced Australian payroll bureau.,Optimize,HIGH,Y
+Inter Continental Chennai Mahabalipuram Resort,G&A,4392.6525296,InterContinental Chennai resort — corporate offsite / event venue (India).,Terminate,HIGH,Y
+Jetbrains S.R.O.,Engineering,4083.0737191999997,JetBrains — IntelliJ/PyCharm/WebStorm IDE licences for engineering.,Optimize,HIGH,Y
+Crowe Horwath Revizija D.O.O.,Professional Services,4061.84964,Crowe Horwath Croatia — statutory audit for Croatian entity; sits with audit cluster.,Consolidate,HIGH,Y
+Puducherry Backwater Resort Private Limited,G&A,4055.9947216,Puducherry Backwater Resort — Indian offsite venue / corporate event spend.,Terminate,HIGH,Y
+Orionw Llc,Professional Services,4025.2563999999998,OrionW LLC — small US advisory/consulting firm; ad-hoc engagement.,Optimize,LOW,Y
+Adobe Systems Software,SaaS,3928.6502464,Adobe — Creative Cloud / Acrobat licences for design and document workflows.,Optimize,HIGH,Y
+"Common Desk, Llc",Facilities,3842.2902,Common Desk — US coworking provider; part of the workspace cluster.,Consolidate,HIGH,Y
+Hep Elektra D.O.O.,Facilities,3734.7060744,HEP Elektra — Croatian electricity utility for the Zagreb / Split offices.,Optimize,HIGH,Y
+Zivi Napitak D.O.O.,Facilities,3699.576564,'Živi Napitak' — Croatian beverage / juice supplier for office kitchen.,Optimize,MED,Y
+Gym4You D.O.O.,G&A,3692.257916,Gym4You — Croatian gym-membership employee benefit.,Optimize,HIGH,Y
+Aha! Labs Inc,Product,3689.3304568,Aha! — product roadmap / strategy / ideas-management software.,Optimize,HIGH,Y
+Apple Retail Uk Ltd,Engineering,3548.0805504,Apple Retail UK — MacBook / iPhone hardware procurement (UK).,Consolidate,HIGH,Y
+"Kryterion, Inc.",G&A,3541.4937672,Kryterion — online certification proctoring / exams platform.,Optimize,HIGH,Y
+Npm Inc,Engineering,3534.9069839999997,npm Inc (GitHub) — npm private registry / Enterprise subscription for JS dependencies.,Optimize,HIGH,Y
+Pinsent Masons Mpillay Llp,Legal,4077.8263165000003,Pinsent Masons MPillay — Singapore arm of Pinsent Masons; APAC corporate counsel.,Consolidate,HIGH,Y
+Calm Achiever(A Unit Of Mohsin Ali Vakil),G&A,4071.0143285000004,Calm Achiever — Indian wellness/coaching provider (sole-trader unit); employee well-being.,Optimize,LOW,Y
+Pluxee India Private Limited,G&A,3994.3794635000004,Pluxee India (ex-Sodexo Benefits & Rewards) — meal/benefits vouchers; consolidates with Sodexo India.,Consolidate,HIGH,Y
+Oâ€™Donnell Salzano Lawyers,Legal,3955.2105325,O'Donnell Salzano — Australian law firm; local outside counsel.,Consolidate,HIGH,Y
+Papertrail Inc,Engineering,3899.86313,Papertrail (SolarWinds) — cloud log aggregation; overlaps SolarWinds/UptimeRobot observability stack.,Consolidate,HIGH,Y
+Sniper Systems And Solutions Private Limited,Engineering,3899.0116315,Sniper Systems & Solutions — Indian IT-systems integrator / hardware & networking reseller.,Optimize,MED,Y
+Trocadero (London) Hotel Ltd,G&A,3867.5061870000004,Trocadero (London) Hotel — corporate stay / event venue.,Terminate,HIGH,Y
+Semrush Inc,Marketing,3729.56343,SEMrush — SEO / SEM / competitive-intel marketing platform.,Optimize,HIGH,Y
+Golubica Parking D.O.O.,Facilities,3726.1574360000004,Golubica Parking — Croatian car-park operator (office parking).,Optimize,HIGH,Y
+Vodafone (Australian),G&A,3671.661532,Vodafone Australia — mobile carrier; in multi-telecom cluster.,Consolidate,HIGH,Y
+Ikea Hrvatska D.O.O.,Facilities,3609.5021415,IKEA Croatia — office furniture / fit-out purchases.,Optimize,HIGH,Y
+Orcola D.O.O.,Professional Services,3544.7882555,Croatian D.O.O. (Orcola) — small unidentified services supplier.,Optimize,LOW,Y
+Info Edge India Limited,G&A,3536.2732705000003,Info Edge (Naukri.com) — Indian recruitment job-board / employer subscription.,Consolidate,HIGH,Y
+Grad Split,Facilities,3482.628865,City of Split — municipal taxes / permits / fees for the Split office.,Optimize,HIGH,Y
+T-Mobile,G&A,3357.4585855,T-Mobile — mobile carrier; in multi-telecom cluster.,Consolidate,HIGH,Y
+Akton D.O.O.,Professional Services,3253.5757685000003,Croatian D.O.O. (Akton) — small unidentified services supplier.,Optimize,LOW,Y
+Bureau Veritas Croatia D.O.O.,G&A,3199.931363,Bureau Veritas Croatia — testing / inspection / ISO-certification body.,Optimize,HIGH,Y
+Cici Prudential Life Insurance Co. Ltd.,G&A,3194.822372,ICICI Prudential Life — Indian group-life insurance for employees.,Consolidate,HIGH,Y
+Ncc Services Limited,Engineering,3036.443651,NCC Group — cybersecurity testing / pen-test / managed security services.,Optimize,MED,Y
+Smartsheet Inc.,SaaS,2994.7202245000003,Smartsheet — work / project management spreadsheets; overlaps Jira/Trello/Asana.,Consolidate,HIGH,Y
+Good Game Global D.O.O.,Marketing,2953.8482965000003,Croatian 'Good Game Global' — marketing/branding/events agency.,Optimize,LOW,Y
+Garaå¾A Firule D.O.O.,Facilities,2930.0063385000003,Garaža Firule — parking garage in Split (employee/visitor parking).,Optimize,MED,Y
+Crossland,Legal,2924.045849,Crossland Employment Solicitors — UK boutique employment law firm.,Consolidate,MED,Y
+It London,Engineering,2838.0445005,'IT London' — UK SMB IT-support / MSP for office endpoints.,Optimize,MED,Y
+Terrapinn Holdings Ltd,Marketing,2838.0445005,Terrapinn — B2B conference / trade-show organiser; sponsorship or booth spend.,Terminate,HIGH,Y
+Elemental Life Solutions Llp,G&A,2806.539056,Elemental Life Solutions — Indian wellness / employee-benefits LLP.,Optimize,LOW,Y
+United Flow Ltd (The Goodness Project),G&A,2744.3796655,The Goodness Project — UK workplace wellness / yoga / mindfulness sessions.,Terminate,MED,Y
+Mcburneys Charted Accountants,Professional Services,2711.171224,McBurneys Chartered Accountants — UK small-firm accountancy.,Consolidate,HIGH,Y
+Cleverland Winery Resort,G&A,2662.6358095,Cleverland Winery Resort — offsite / corporate event venue.,Terminate,HIGH,Y
+Ag Grid Ltd,Engineering,2653.269326,AG Grid — JavaScript data-grid component library / enterprise licence.,Optimize,HIGH,Y
+Lusha,Sales,2605.58541,Lusha — sales-contact / prospecting data; overlaps Cognism and 6sense.,Consolidate,HIGH,Y
+My Foodiverse Llp,Facilities,2488.9301155000003,MyFoodiverse — Indian office-catering / corporate-food provider.,Optimize,MED,Y
+4Imprint Direct Ltd,Marketing,2436.1372085000003,4imprint — promotional / branded merchandise (swag).,Consolidate,HIGH,Y
+City Pantry Ltd,Facilities,2419.1072385,City Pantry (Just Eat for Business) — UK office-catering ordering platform.,Consolidate,HIGH,Y
+Stipe Piric,Professional Services,2301.6004455,Croatian individual contractor (Stipe Pirić) — freelance services or expense reimbursement.,Terminate,LOW,Y
+Office Move London,Facilities,2293.0854605,Office Move London — one-off commercial office relocation services.,Terminate,HIGH,Y
+Pink Ribbon Shop,Marketing,2250.5105355,Pink Ribbon Shop — breast-cancer-awareness merchandise / corporate-gifting spend.,Terminate,MED,Y
+Starhub Ltd (Supplier),G&A,2205.381115,Starhub — Singapore telecom carrier; in multi-telecom cluster.,Consolidate,HIGH,Y
+N S Shastri And Co,Professional Services,2194.3116345000003,N.S. Shastri & Co — Indian chartered accountants.,Consolidate,HIGH,Y
+John Smith,Professional Services,2162.8061900000002,Individual payee 'John Smith' — likely a contractor or expense reimbursement.,Terminate,LOW,Y
+Fabiola Thistlewhaite,Professional Services,2154.291205,Individual contractor / consultant (Fabiola Thistlewhaite); ad-hoc engagement.,Terminate,LOW,Y
+Hp Inc Uk Limited,Engineering,2136.4097365000002,HP UK — laptop / workstation / printer hardware procurement.,Optimize,HIGH,Y
+Cision Pr Newswire,Marketing,2110.0132830000002,Cision PR Newswire — press-release distribution & media-monitoring.,Optimize,HIGH,Y
+George Anchor,Professional Services,2107.4587875,Individual contractor / payee 'George Anchor'; ad-hoc engagement or expense.,Terminate,LOW,Y
+"Yoxel, Inc",SaaS,2043.5964000000001,Yoxel — Salesforce <-> Gmail/Calendar sync & sales-activity capture.,Optimize,MED,Y
+Grt Hotels And Resorts P Ltd,G&A,2031.6754210000001,GRT Hotels (India) — corporate stay / event spend.,Terminate,HIGH,Y
+Apple Pty Ltd,Engineering,2030.8239225000002,Apple Australia — Mac/iPhone hardware procurement (AU).,Consolidate,HIGH,Y
+Slack Technologies Limited,SaaS,1989.100496,Slack — workplace messaging / collaboration.,Optimize,HIGH,Y
+G S Notary Public Limited,Legal,1935.4560905,G S Notary Public — UK notary services (document apostille / certification).,Optimize,HIGH,Y
+Apple Distribution International Ltd,Engineering,1913.3171295000002,Apple (IE) — App Store / Apple services billing entity; consolidate with Apple regional rows.,Consolidate,HIGH,Y
+Porezno Savjetniå¡Tvo Tuk D.O.O.,Professional Services,1812.8403065,Porezno Savjetništvo Tuk — Croatian tax-advisory firm.,Consolidate,HIGH,Y
+Susan Lee,Professional Services,1761.7503965,Individual contractor / payee 'Susan Lee'; ad-hoc engagement.,Terminate,LOW,Y
+Ansar Madovic,Professional Services,1731.947949,Individual contractor / payee 'Ansar Madović' (Croatian); ad-hoc engagement.,Terminate,LOW,Y
+"Radius Group, Inc",Professional Services,1722.5814655000001,Radius Group — small US advisory / business-services firm.,Terminate,LOW,Y
+Aquila Remete D.O.O.,Professional Services,1706.402994,Croatian D.O.O. (Aquila Remete) — small unidentified services supplier.,Terminate,LOW,Y
+Clime India Private Limited,G&A,1678.3035435000002,Clime India — Indian corporate-services / compliance provider (potentially Acclime-affiliated).,Consolidate,LOW,Y
+"Golden Mean, Inc",Professional Services,1658.719078,Generic US Inc. (Golden Mean) — small consulting / services supplier.,Terminate,LOW,Y
+Paint & Fun Vl. Martina Milkova Nikolova,G&A,1654.4615855000002,Croatian 'Paint & Fun' — painting/team-building social event provider.,Terminate,MED,Y
+Carrington Communications,Marketing,1654.4615855000002,Carrington Communications — UK PR / communications agency.,Terminate,MED,Y
+Crayond Digital Private Limited,Marketing,1645.9466005000002,Crayond — Indian digital / product-design agency.,Terminate,MED,Y
+Studentski Centar Karlovac,G&A,1548.8757715000002,Student Centre Karlovac — Croatian student-contract labour intermediary; duplicates Zagreb/Split.,Consolidate,MED,Y
+Lajnap Comedy Booking D.O.O.,G&A,1536.103294,Croatian comedy / entertainment booking agency — company-event entertainment.,Terminate,HIGH,Y
+British Telecommunications,G&A,1492.6768705000002,BT — UK fixed-line / broadband / business telecom; in multi-telecom cluster.,Consolidate,HIGH,Y
+Etm Concessions Ltd,G&A,1418.596501,ETM Group — UK restaurant/bar group; corporate-dining / event venue spend.,Terminate,MED,Y
+Radisson Grt - Unit Of Hotels & Resorts Pvt Ltd,G&A,1405.8240235,Radisson GRT (Chennai) — hotel stay / event venue spend.,Terminate,HIGH,Y
+Ariba Inc,SaaS,1363.2490985000002,SAP Ariba — procurement / supplier-management network.,Optimize,HIGH,Y
+Chamiers Recreation Club,G&A,1337.7041435,Chamiers Recreation Club (Chennai) — corporate club membership / events.,Terminate,MED,Y
+Quadrant Law Llc,Legal,1326.634663,Quadrant Law — Singapore law firm; APAC outside counsel.,Consolidate,HIGH,Y
+Docusign,SaaS,1307.9016960000001,DocuSign — e-signature platform.,Optimize,HIGH,Y
+Inside Edge Novated Leasing,G&A,1287.4657320000001,Inside Edge — Australian novated car-lease salary-sacrifice provider.,Optimize,HIGH,Y
+Rhea D.O.O.,Professional Services,1253.405792,Croatian D.O.O. (Rhea) — small unidentified services supplier.,Optimize,LOW,Y
+P S Recreation Club,G&A,1219.3458520000001,Recreation-club membership (India) — employee club access.,Terminate,MED,Y
+Fastspring,Finance,1179.3254225,FastSpring — merchant-of-record for digital-product sales / billing.,Optimize,HIGH,Y
+Dsv Solutions A/S,G&A,1162.2954525,DSV — Danish global freight forwarder / logistics.,Optimize,HIGH,Y
+Curzon Green Solicitors,Legal,1158.03796,Curzon Green Solicitors — UK law firm; outside counsel.,Consolidate,HIGH,Y
+Icare Nsw,G&A,1150.3744735,icare NSW — statutory workers-compensation insurer (New South Wales).,Consolidate,HIGH,Y
+Thomas Mansfield Solicitors Limited,Legal,1135.0475005,Thomas Mansfield — UK employment-law specialist solicitors.,Consolidate,HIGH,Y
+Amazon.Co.Uk,G&A,1106.94805,Amazon UK — ad-hoc office supplies / incidentals procurement.,Optimize,HIGH,Y
+Backoffice Associates,SaaS,1079.700098,BackOffice Associates (now Syniti) — data-quality / data-migration software.,Optimize,MED,Y
+Oladi D.O.O.,Professional Services,1064.373125,Croatian D.O.O. (Oladi) — small unidentified services supplier.,Terminate,LOW,Y
+Integrated Personnel Services,G&A,1054.155143,Integrated Personnel Services — Indian staffing / recruitment agency.,Consolidate,HIGH,Y
+Mãœller Trgovina Zagreb D.O.O.,Facilities,1050.749149,Müller Croatia — drogerie / personal-care retailer; office supplies & kitchen consumables.,Optimize,HIGH,Y
+Lunch Nutrition D.O.O.,Facilities,1011.5802180000001,Lunch Nutrition — Croatian daily office-lunch / catering service.,Consolidate,HIGH,Y
+Winmaxi Tours & Travels,G&A,1001.362236,Winmaxi Tours & Travels — Indian travel agency; overlaps with Navan T&E.,Consolidate,MED,Y
+Digitalna Produkcija J.D.O.O.,Marketing,992.847251,Croatian digital-media / video production studio.,Terminate,MED,Y
+Computershare-Caboodle Technology Limited,G&A,980.926272,Caboodle (Computershare) — UK employee-benefits / salary-sacrifice platform.,Optimize,HIGH,Y
+Allianz Wa,G&A,970.70829,Allianz Western Australia workers-compensation cover; in insurance cluster.,Consolidate,HIGH,Y
+Trending Technology Services Gmbh,Engineering,961.3418065000001,German IT-services / contractor (Trending Technology Services GmbH); small engagement.,Optimize,LOW,Y
+"Godaddy.Com, Llc",Engineering,923.0243740000001,GoDaddy — domain registrar & DNS.,Consolidate,HIGH,Y
+Time Out Group,Marketing,920.4698785,Time Out — city-lifestyle media; advertising / sponsorship spend.,Terminate,MED,Y
+Raiffeisenbank Austria D.D.,Finance,919.61838,Raiffeisenbank (Croatia) — corporate bank fees / banking services.,Optimize,HIGH,Y
+Galop-Prijevoz D.O.O.,Facilities,907.697401,Galop-Prijevoz — Croatian passenger-transport / staff shuttle provider.,Optimize,MED,Y
+Lane Ip Limited,Legal,851.4985,Lane IP — UK trademark / IP-prosecution law firm.,Consolidate,HIGH,Y
+Urbani Eventi D.O.O.,G&A,850.6470015000001,Urbani Eventi — Croatian event-management agency for company events.,Terminate,MED,Y
+Smashing Media Ag,Engineering,849.795503,Smashing Magazine — front-end-dev conferences / book / membership.,Terminate,HIGH,Y
+Epignosis Llc,G&A,832.765533,Epignosis (TalentLMS) — learning-management system for employee training.,Optimize,HIGH,Y
+Croatia Airlines,G&A,831.9140345000001,Croatia Airlines — direct flight bookings outside the Navan platform.,Consolidate,HIGH,Y
+Bb Football Scouting J.D.O.O.,G&A,822.547551,Croatian 'BB Football Scouting' J.D.O.O. — sponsorship / team-building activity.,Terminate,LOW,Y
+Boe Croatia D.O.O.,Professional Services,814.0325660000001,Croatian D.O.O. (BOE Croatia) — small unidentified services supplier.,Terminate,LOW,Y
+Potomac D.O.O.,Professional Services,805.5175810000001,Croatian D.O.O. (Potomac) — small unidentified services supplier.,Terminate,LOW,Y
+"President Hotel And Tower Co., Ltd",G&A,802.9630855,President Hotel — corporate stay / event venue spend.,Terminate,HIGH,Y
+Friends Sports Club,G&A,797.002596,Friends Sports Club — recreation-club membership / team event spend.,Terminate,MED,Y
+The Cycle Gap Adyar,G&A,765.4971515000001,"The Cycle Gap (Adyar, Chennai) — bicycle retailer; likely cycle-to-work benefit purchases.",Terminate,MED,Y
+Apple - Amer,Engineering,763.7941545,Apple Americas — hardware procurement (US entity); consolidate Apple billing globally.,Consolidate,HIGH,Y
+Klg - Kalra Legal Group,Legal,681.1988,Kalra Legal Group — Indian corporate / commercial law firm.,Consolidate,HIGH,Y
+Kilgannon & Partners Llp,Legal,681.1988,Kilgannon & Partners — UK/IE solicitors (commercial/recruitment law).,Consolidate,MED,Y
+Uk Postbox Limited,G&A,670.1293195000001,UK Postbox — virtual-mailbox / mail-scanning service for registered address.,Optimize,HIGH,Y
+Catering Iviä‡ D.O.O.,Facilities,669.277821,Catering Ivić — Croatian event/office catering supplier.,Consolidate,HIGH,Y
+Blink Events,G&A,664.1688300000001,Blink Events — UK event-production agency.,Terminate,MED,Y
+Grafo-Jan,Marketing,662.4658330000001,"Grafo-Jan — Croatian print shop (collateral, business cards, posters).",Optimize,MED,Y
+Mesa Verde,G&A,662.4658330000001,Mesa Verde restaurant — corporate dinner / event venue spend.,Terminate,MED,Y
+Pixsy Inc,Legal,613.07892,Pixsy — automated image-copyright monitoring / claim recovery.,Terminate,HIGH,Y
+Dun & Bradstreet D.O.O.,G&A,609.6729260000001,Dun & Bradstreet Croatia — business-credit / KYC data subscription.,Optimize,HIGH,Y
+Induslaw,Legal,596.04895,IndusLaw — Indian corporate / commercial law firm.,Consolidate,HIGH,Y
+Trans-Agram Obrt Za Dostavu,G&A,580.721977,Croatian sole-trader delivery / courier service (Trans-Agram).,Optimize,MED,Y
+Landu Law Solicitors,Legal,567.9494995,Landu Law Solicitors — UK boutique law firm.,Consolidate,HIGH,Y
+Arena Center Zagreb D.O.O.,G&A,567.0980010000001,Arena Centar Zagreb — shopping/event venue; team-event or office-incidentals spend.,Terminate,MED,Y
+Obrt Za Ugostiteljstvo Mirakul,Facilities,565.3950040000001,Croatian hospitality sole-trader (Mirakul) — catering / event-food supplier.,Consolidate,MED,Y
+Oakberry Jr D.O.O.,Facilities,534.7410580000001,Oakberry açai bowls (Croatian franchisee) — office snacks / perks.,Terminate,MED,Y
+Tau On-Line D.O.O.,Engineering,533.8895595,Croatian D.O.O. 'Tau On-Line' — small IT / online services supplier.,Terminate,LOW,Y
+Magic Mountain Saloon,G&A,523.6715775,Magic Mountain Saloon — bar/restaurant; team event spend.,Terminate,HIGH,Y
+Hotel Zonar,G&A,522.8200790000001,Hotel Zonar — hotel stay / event venue spend.,Terminate,HIGH,Y
+Roto Dinamic D.O.O.,Facilities,511.7505985,Roto Dinamic — Croatian wholesale / FMCG distributor; office kitchen / supplies.,Optimize,MED,Y
+Tm Forum,Marketing,510.04760150000004,TM Forum (duplicate billing of row 24); consolidate to a single TM Forum membership.,Consolidate,HIGH,Y
+Marvie Hotel - Krupa D.O.O.,G&A,501.5326165,Marvie Hotel (Split) — hotel stay / event venue spend.,Terminate,HIGH,Y
+Merchandise Ltd,Marketing,490.463136,'Merchandise Ltd' — branded swag / promo-product supplier; overlaps 4imprint.,Consolidate,MED,Y
+Yellow Submarine D.O.O.,Professional Services,486.2056435,Croatian D.O.O. (Yellow Submarine) — small unidentified services supplier.,Terminate,LOW,Y
+Streamlinereforms Inc,Professional Services,482.79964950000004,Streamline Reforms Inc — small US compliance/process consultancy.,Terminate,LOW,Y
+Make And Grow Ltd,G&A,482.79964950000004,'Make And Grow' — UK creative-workshops / L&D / team-development provider.,Terminate,LOW,Y
+Obiteljski Hoteli D.O.O.,G&A,474.2846645,'Obiteljski Hoteli' (Family Hotels Croatia) — hotel stay / event spend.,Terminate,HIGH,Y
+Rudan D.O.O.,G&A,472.58166750000004,Croatian 'Rudan' — restaurant / event venue spend.,Terminate,MED,Y
+Entrio Tehnologije D.O.O.,G&A,472.58166750000004,Entrio — Croatian event-ticketing platform; team-event ticket spend.,Terminate,MED,Y
+Vivat Fina Vina D.O.O.,G&A,466.62117800000004,Vivat Fina Vina — Croatian wine retailer; corporate gifting / events.,Terminate,HIGH,Y
+"Figma, Inc.",Product,459.80919,Figma — interface design / collaboration tool.,Optimize,HIGH,Y
+E-Disti D.O.O.,G&A,458.106193,Croatian D.O.O. (E-Disti) — small distribution / logistics supplier.,Terminate,LOW,Y
+Greencell Express Private Limited,G&A,457.2546945,Greencell Express — Indian logistics / courier service.,Terminate,MED,Y
+Edwardian Pastoria Hotels Ltd (The Londoner),G&A,433.41273650000005,The Londoner (Edwardian Hotels) — hotel stay / event venue spend.,Terminate,HIGH,Y
+Tiganda J.D.O.O.,Professional Services,431.7097395,Croatian J.D.O.O. (Tiganda) — small unidentified services supplier.,Terminate,LOW,Y
+"Franklin, Gringer & Cohen, P.C.",Legal,426.6007485,"Franklin, Gringer & Cohen — US employment / commercial law firm.",Consolidate,HIGH,Y
+Blitz - Cinestar D.O.O.,G&A,425.74925,Blitz CineStar — Croatian cinema chain; team-event / corporate movie tickets.,Terminate,HIGH,Y
+Lancefield Bus Service,Facilities,412.12527400000005,Lancefield Bus Service — UK private bus / staff transport service.,Terminate,MED,Y
+Super Odrediå¡Te D.O.O.,G&A,378.065334,Croatian 'Super Odredište' (Super Destination) — travel/events agency.,Terminate,LOW,Y
+Pmi Global Operations Center,G&A,378.065334,Project Management Institute — PMP / certification fees and L&D.,Optimize,HIGH,Y
+Student Packers & Movers,Facilities,371.253346,Indian 'Student Packers & Movers' — relocation / removals service.,Terminate,MED,Y
+Del Posto D.O.O.,G&A,363.58985950000005,Del Posto (Croatia) — restaurant; team event / dinner spend.,Terminate,MED,Y
+Inicijativa Centar Za Edukaciju,G&A,357.62937,Croatian Centre for Education Initiative — training / certification programme.,Terminate,MED,Y
+Niva Transport J.D.O.O.,G&A,357.62937,Croatian J.D.O.O. (Niva Transport) — small transport / logistics supplier.,Terminate,LOW,Y
+Doctor Anywhere Operations Pte Ltd,G&A,346.5598895,Doctor Anywhere (Singapore) — employee telehealth / wellness benefit.,Terminate,HIGH,Y
+Spar Hrvatska D.O.O.,Facilities,340.5994,SPAR Croatia — supermarket; office kitchen / pantry purchases.,Optimize,HIGH,Y
+Pepe'S Italian And Liquor,G&A,338.896403,Pepe's Italian & Liquor — restaurant; team event / dinner spend.,Terminate,HIGH,Y
+"Pluralsight, Llc",G&A,318.460439,Pluralsight — technical e-learning subscriptions for engineering L&D.,Optimize,HIGH,Y
+Maniax Melbourne Cbd,G&A,315.05444500000004,Maniax Melbourne — axe-throwing venue; team-building event.,Terminate,HIGH,Y
+Dnsimple,Engineering,311.648451,DNSimple — DNS hosting / domain management; overlaps with GoDaddy.,Consolidate,HIGH,Y
+Treci Posao D.O.O.,Professional Services,307.3909585,Croatian D.O.O. ('Treći Posao' = Third Job) — small unidentified services supplier.,Terminate,LOW,Y
+Gaucho Restaurants,G&A,302.2819675,Gaucho — UK steakhouse chain; team event / corporate dinner spend.,Terminate,HIGH,Y
+Formswift,Legal,301.430469,FormSwift — DIY legal/business document templates subscription.,Terminate,HIGH,Y
+Safestore Ltd,Facilities,286.9549945,Safestore — UK self-storage; offsite storage of records / equipment.,Optimize,HIGH,Y
+Split Tech City,Marketing,283.54900050000003,Split Tech City — Croatian tech-community / event-sponsorship organisation.,Terminate,MED,Y
+National Securities Depository Limited(Nsdl),G&A,280.994505,NSDL — Indian central securities depository (used for ESOP / shareholding admin).,Optimize,HIGH,Y
+Adamma Info Services Private Limited,G&A,273.3310185,Adamma Info Services — small Indian information / admin services supplier.,Terminate,LOW,Y
+The Riding House Cafe,G&A,264.8160335,The Riding House Café — London restaurant; team-event / dinner spend.,Terminate,MED,Y
+Stillmark Zagreb D.O.O.,Professional Services,263.1130365,Croatian D.O.O. (Stillmark) — small unidentified services supplier.,Terminate,LOW,Y
+Lastpass Ireland Limited,Engineering,263.1130365,LastPass — password-manager subscription; overlaps with GoTo (former parent) tooling.,Consolidate,HIGH,Y
+Taste Of Health,G&A,258.855544,'Taste Of Health' — wellness / healthy-food event programme.,Terminate,LOW,Y
+Infodata,G&A,240.97407550000003,'Infodata' — small data / information-services supplier.,Terminate,LOW,Y
+Amazon (Aus),G&A,233.31058900000002,Amazon Australia — ad-hoc office supplies / incidentals procurement.,Optimize,HIGH,Y
+Regency Hampers Ltd,Marketing,247.877645215,Regency Hampers — UK gift-hampers supplier; corporate-gifting spend.,Terminate,HIGH,Y
+Bella Operation A/S,G&A,240.505819335,Bella Center Copenhagen / Bella Sky — Danish conference venue / event spend.,Terminate,LOW,Y
+The Plant Man,Facilities,234.976949925,The Plant Man — office-plant rental / maintenance service.,Terminate,HIGH,Y
+Media Promo Plus D.O.O.,Marketing,225.762167575,Croatian media / promotional-services agency.,Terminate,MED,Y
+Expert-Ing D.O.O.,Professional Services,224.84068934,Croatian engineering / advisory consultancy (Expert-Ing).,Terminate,LOW,Y
+Atlassian Pty Ltd,Engineering,223.91921110500002,Atlassian — Jira / Confluence / Bitbucket licences; consolidate with Trello.,Consolidate,HIGH,Y
+Djs For U,G&A,220.233298165,'DJs For U' — DJ / entertainment provider for company events.,Terminate,HIGH,Y
+Freepik Company,Marketing,202.72521170000002,Freepik — stock images / illustrations subscription for design.,Optimize,HIGH,Y
+Nastavni Zavod Za Javno Zdravstvo Dr. Andrija Å Tampar,G&A,199.03929876,Andrija Štampar Public Health Institute (Zagreb) — statutory occupational-health checks.,Consolidate,HIGH,Y
+Rishi Events And Entainment,G&A,198.117820525,'Rishi Events And Entertainment' — Indian event organiser for company events.,Terminate,HIGH,Y
+Kosmaz Technologies Croatia,Engineering,195.35338582,Kosmaz Technologies Croatia — small Croatian IT-services supplier.,Terminate,LOW,Y
+Dhl,G&A,190.745994645,DHL — international parcel / shipping carrier.,Consolidate,HIGH,Y
+Hotel Laguna D.D.,G&A,189.82451641,Hotel Laguna — Croatian hotel; stay / event venue spend.,Terminate,HIGH,Y
+Bigshare Services Private Limited,G&A,187.98155994,Bigshare Services — Indian Registrar & Transfer Agent (shareholder / ESOP record-keeping).,Optimize,HIGH,Y
+Zettanet,G&A,183.374168765,Zettanet — Australian business ISP / fibre provider.,Consolidate,HIGH,Y
+Hahn Air,G&A,183.374168765,Hahn Air — IATA airline-ticketing intermediary; in T&E cluster.,Consolidate,HIGH,Y
+Vitality Works,G&A,181.53121229500002,Vitality Works — Australian workplace-health / EAP / wellness programmes.,Terminate,MED,Y
+Avoxi Inc,SaaS,177.845299355,AVOXI — cloud-telephony / global business numbers.,Consolidate,HIGH,Y
+Zapier Inc.,SaaS,166.787560535,Zapier — no-code workflow automation between SaaS apps.,Optimize,HIGH,Y
+"Solarwinds, Inc",Engineering,165.86608230000002,SolarWinds — infrastructure monitoring; overlaps Papertrail (also SolarWinds) and UptimeRobot.,Consolidate,HIGH,Y
+Xenon Savjetovanje D.O.O.,Professional Services,164.02312583,Croatian D.O.O. ('Xenon Savjetovanje' = Xenon Advisory) — small consultancy.,Terminate,LOW,Y
+Floom Ltd,Marketing,162.18016936,Floom — UK florist marketplace; corporate-gifting / event flowers.,Terminate,HIGH,Y
+Notino S.R.O.,G&A,161.258691125,Notino — Czech online cosmetics retailer; small employee-perk / gift spend.,Terminate,HIGH,Y
+"Paint&Wine, Vl. Stevo Dosen",G&A,159.415734655,Croatian 'Paint & Wine' sole-trader — team-building social event provider.,Terminate,HIGH,Y
+Parcelforce Worldwide,G&A,154.80834348000002,Parcelforce Worldwide — UK parcel carrier; in shipping cluster.,Consolidate,HIGH,Y
+Advena,Professional Services,153.886865245,'Advena' — small advisory / compliance supplier (function uncertain at this spend).,Terminate,LOW,Y
+Hrvatski Nezavisnici Izvoznici Softvera,G&A,153.886865245,Croatian Independent Software Exporters Association — industry-body membership fee.,Terminate,HIGH,Y
+Monile J.D.O.O.,Professional Services,152.043908775,Croatian J.D.O.O. (Monile) — small unidentified services supplier.,Terminate,LOW,Y
+Puzzle Promotion J.D.O.O.,Marketing,142.829126425,Croatian promotional / merchandise agency (Puzzle Promotion).,Terminate,MED,Y
+Zagrebaä_x008d_Ki Holding D.O.O.,Facilities,142.829126425,Zagreb Holding — Zagreb municipal utility group (waste / parking / utilities).,Optimize,HIGH,Y
+Event Ors,G&A,142.829126425,'Event Ors' — small event-organising supplier.,Terminate,MED,Y
+Sportkart D.O.O.,G&A,140.986169955,Sportkart Croatia — go-karting / team-event venue.,Terminate,HIGH,Y
+"Interaction Design Foundation, Inc",Product,138.22173525,Interaction Design Foundation — online UX/design course subscription for product/design team.,Terminate,HIGH,Y
+(Blank),Professional Services,137.300257015,Unnamed / '(Blank)' payee row in source data — unidentified small expense.,Terminate,LOW,Y
+Escape Art D.O.O.,G&A,132.69286584,Escape Art — Croatian escape-room venue; team-building event.,Terminate,HIGH,Y
+Fero-Term,Facilities,130.84990937,Fero-Term — Croatian plumbing / HVAC / installations retailer; office maintenance.,Terminate,HIGH,Y
+Ustanova Za Zdravstvenu Skrb P.P.,G&A,130.84990937,Croatian 'P.P.' health-care institution — occupational-health clinic; consolidate with other Croatian occ-health vendors.,Consolidate,HIGH,Y
+Vistaprint,Marketing,129.928431135,"Vistaprint — printed marketing collateral (business cards, banners).",Consolidate,HIGH,Y
+Teb Poslovno Savjetovanje D.O.O.,Professional Services,129.00695290000002,TEB Poslovno Savjetovanje — Croatian accounting / tax advisory firm.,Consolidate,HIGH,Y
+Illunis D.O.O.,Engineering,128.085474665,Croatian D.O.O. (Illunis) — small unidentified IT/tech supplier.,Terminate,LOW,Y
+The Cook Kitchen,Facilities,122.55660525500001,'The Cook Kitchen' — corporate-catering / shared-kitchen supplier.,Terminate,MED,Y
+Australian Taxation Office (Ato),Finance,122.55660525500001,Australian Taxation Office — statutory tax payments / penalties.,Optimize,HIGH,Y
+Capitol Services,G&A,119.79217055000001,Capitol Services — US registered-agent / corporate-services firm (Delaware filings).,Consolidate,HIGH,Y
+Bonus Opinio D.O.O.,Professional Services,119.79217055000001,Croatian D.O.O. (Bonus Opinio) — small unidentified advisory supplier.,Terminate,LOW,Y
+Dhl Express (Uk) Ltd,G&A,118.870692315,DHL Express UK — express parcel carrier; consolidate with global DHL.,Consolidate,HIGH,Y
+Kat'S Kitchen D.O.O.,Facilities,118.870692315,Kat's Kitchen — Croatian catering / food supplier.,Terminate,MED,Y
+Soho Kitchen Ltd,G&A,104.12704055500001,Soho Kitchen — UK restaurant / catering; team-event spend.,Terminate,MED,Y
+Fortis Trade J.D.O.O.,Facilities,94.912258205,Croatian J.D.O.O. (Fortis Trade) — small office-supplies / trade supplier.,Terminate,LOW,Y
+Till Trade D.O.O.,Facilities,93.06930173500001,Croatian D.O.O. (Till Trade) — small office-supplies / trade supplier.,Terminate,LOW,Y
+Pret A Manger,Facilities,92.1478235,Pret A Manger — coffee / lunch chain; petty office / meeting spend.,Terminate,HIGH,Y
+Axil Coffee Roasters,Facilities,89.383388795,Axil Coffee Roasters (Melbourne) — office coffee / café spend.,Terminate,HIGH,Y
+Pepco Croatia D.O.O.,Facilities,89.383388795,Pepco Croatia — discount homeware / supplies retailer; ad-hoc office items.,Terminate,HIGH,Y
+Lemia D.O.O.,Facilities,87.540432325,Croatian D.O.O. (Lemia) — small office-supplies / sundries supplier.,Terminate,LOW,Y
+Retriever Llc,Marketing,87.540432325,'Retriever LLC' — small media-monitoring / marketing-data supplier.,Terminate,LOW,Y
+Meluba Limited,Professional Services,87.540432325,'Meluba Limited' — small UK services supplier (function uncertain).,Terminate,LOW,Y
+London Waste Management,Facilities,85.69747585500001,London Waste Management — office waste / recycling collection.,Optimize,HIGH,Y
+Hilton Garden Inn - Zagreb City Hotels D.O.O.,G&A,82.011562915,Hilton Garden Inn Zagreb — hotel stay / event venue spend.,Terminate,HIGH,Y
+Lider Media D.O.O.,Marketing,80.16860644500001,Lider Media — Croatian business-news publisher; ad placements / subscriptions.,Terminate,HIGH,Y
+Uptime Robot Service Provider Ltd,Engineering,78.325649975,UptimeRobot — website / endpoint uptime monitoring; overlaps SolarWinds/Papertrail.,Consolidate,HIGH,Y
+Mithras Consultants,Professional Services,77.40417174000001,Mithras Consultants — small UK consultancy; ad-hoc engagement.,Terminate,LOW,Y
+6Sense Insights Inc,Sales,75.56121527,6sense — account-based marketing / intent data; overlaps Cognism and Lusha.,Consolidate,HIGH,Y
+Ico,Legal,67.26791115500001,Information Commissioner's Office — UK data-protection registration fee (statutory).,Optimize,HIGH,Y
+Sportska Udruga Split,G&A,66.34643292,Split Sports Association — community sport sponsorship / event spend.,Terminate,MED,Y
+Prezzee,G&A,63.581998215000006,Prezzee — digital gift-cards platform; employee gifting.,Terminate,HIGH,Y
+Inet Telecoms Ltd.,G&A,62.660519980000004,Inet Telecoms — UK business telecom / VoIP provider; in multi-telecom cluster.,Consolidate,HIGH,Y
+Wolt Enterprises Oy,Facilities,61.739041745,Wolt — food-delivery for office meals / overtime catering.,Terminate,HIGH,Y
+Platinum Office D.O.O.,Facilities,61.739041745,Platinum Office — Croatian office-supplies / stationery supplier.,Terminate,MED,Y
+Snappy Snaps,Marketing,58.97460704,Snappy Snaps — UK photo printing / marketing-collateral printing.,Terminate,HIGH,Y
+New Block D.O.O.,Professional Services,56.210172335,Croatian D.O.O. (New Block) — small unidentified supplier.,Terminate,LOW,Y
+Cayman Islands Government,Legal,56.210172335,Cayman Islands Government — annual entity / registry fees for Cayman subsidiary.,Optimize,HIGH,Y
+Officeworks,Facilities,56.210172335,Officeworks — Australian office-supplies retailer.,Optimize,HIGH,Y
+Click Send Pty Ltd,SaaS,55.2886941,ClickSend — bulk SMS / email / fax API; low residual use.,Terminate,HIGH,Y
+Kall Kwik Centre 565,Marketing,55.2886941,Kall Kwik — UK print-shop branch (collateral / business cards).,Consolidate,HIGH,Y
+Shilton Hospitality Llp,G&A,55.2886941,Shilton Hospitality — Indian hospitality provider; team-event spend.,Terminate,MED,Y
+Axosoft Gitkraken,Engineering,54.367215865,GitKraken (Axosoft) — git GUI client subscription; overlaps free Git tooling.,Terminate,HIGH,Y
+Istra Wine,G&A,53.44573763,Istra Wine — Istrian wine merchant; corporate gifting / event spend.,Terminate,HIGH,Y
+Gophr,G&A,51.60278116,Gophr — UK same-day courier / delivery API.,Terminate,HIGH,Y
+Pan-Pek D.O.O.,Facilities,49.75982469,Pan-Pek — Croatian bakery chain; office breakfast / pantry spend.,Terminate,HIGH,Y
+Uber *Eats,Facilities,49.75982469,Uber Eats — office meal-delivery; in catering / food-delivery cluster.,Terminate,HIGH,Y
+Fedex Express Uk Transportation Ltd,G&A,46.995389985,FedEx UK — express parcel carrier; consolidate with DHL/Parcelforce.,Consolidate,HIGH,Y
+Garden City D.O.O.,G&A,45.152433515,Croatian D.O.O. (Garden City) — small unidentified events / venue supplier.,Terminate,LOW,Y
+Livingstone,Professional Services,40.54504234,Livingstone — software-asset-management (SAM) / vendor-licensing consultancy.,Terminate,LOW,Y
+Ekupi D.O.O.,Facilities,39.623564105,eKupi — Croatian online retailer; ad-hoc office incidentals.,Terminate,HIGH,Y
+Farmacia - Specijalizirana Prodavaonica D.O.O.,G&A,35.937651165,Croatian specialty pharmacy — small first-aid / health-supplies spend.,Terminate,HIGH,Y
+Cupcake Central (Life Is Sweet Bakery),G&A,35.01617293,Cupcake Central (Melbourne) — team-event / celebration spend.,Terminate,HIGH,Y
+Post Office Ltd,G&A,32.251738225000004,UK Post Office — postage / mail services.,Consolidate,HIGH,Y
+Currys Pc World,Engineering,30.408781755,Currys PC World — UK consumer electronics retailer; ad-hoc IT-hardware purchases.,Terminate,HIGH,Y
+Brodomerkur D.D.,Facilities,28.565825285000003,Brodomerkur — Croatian construction / hardware materials retailer (office maintenance).,Terminate,HIGH,Y
+Sport Vision D.O.O.,G&A,25.80139058,Sport Vision — Croatian sportswear retailer; small employee-event / team-kit spend.,Terminate,HIGH,Y
+Harissa D.O.O.,G&A,21.193999405,Croatian restaurant Harissa — team dinner / event spend.,Terminate,MED,Y
+Specijalisticka Ordinacija Medicine Rada I Sporta Ina Kardos,G&A,20.27252117,Croatian Dr. Ina Kardos occupational-/sports-medicine clinic — pre-employment / annual checks.,Consolidate,HIGH,Y
+Specijalisticka Ordinacija Medicine Rada Helena Blazic,G&A,20.27252117,Croatian Dr. Helena Blažić occupational-medicine clinic — pre-employment / annual checks.,Consolidate,HIGH,Y
+Ustanova Za Medicinu Rada I Sporta Dr. Novacki,G&A,20.27252117,Croatian Dr. Novački occupational- / sports-medicine institution — statutory worker health checks.,Consolidate,HIGH,Y
+M&S Simply Food,Facilities,19.351042935000002,Marks & Spencer Simply Food — office groceries / snacks.,Terminate,HIGH,Y
+Bakemono Bakers Melbourne,G&A,18.4295647,Bakemono Bakers (Melbourne) — small team-event / celebration spend.,Terminate,HIGH,Y
+Coles,Facilities,17.508086465,Coles — Australian supermarket; office pantry / incidentals.,Terminate,HIGH,Y
